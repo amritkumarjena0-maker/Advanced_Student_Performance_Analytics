@@ -81,4 +81,4 @@ An advanced student performance management and analytics system developed using 
 ```
 
 ## Note
-Ensure that MySQL Server is running and the database credentials are configured correctly before executing the application.
+Ensure that MySQL Server is running and the database credentials are configured correctly before executing the application..
